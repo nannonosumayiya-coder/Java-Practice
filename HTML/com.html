@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="text-align: center; color: black; background-color: blue;">COMMUNITY EVENT REGISTRATION</h1>
+    <form action="/submit_registration" method="post">
+        <fieldset>
+            <legend style="color: blue;">Personal Information</legend>
+            <label for="fname">Full Name:</label>
+            <input type="text" name="full name" id="full name"required>
+            <br><br>
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" required>
+              <br><br>
+            <label for="phone">Phone Number:</label>
+            <input type="tel" name="phone" id="phone" required placeholder="enter your phone number">
+              <br><br>
+            <label for="age">Age:</label>
+            <input type="number" name="age" id="age" min="18" max="100"required>
+               <br><br>
+            <label for="birthdate">Birth Date:</label>
+            <input type="date" name="birthdate" id="birthdate"required>
+              <br><br>
+            <label for="g">Gender:</label>
+                <br><br>
+            <input type="radio" name="gender" id="male" value="Male"required>
+            <label for="male">Male</label>
+               <br><br>
+            <input type="radio" name="gender" id="female" value="Female"required>
+            <label for="female">Female</label>
+             <br><br>
+            <input type="radio" name="gender" id="other" value="Other">
+            <label for="other">Other</label>
+             <br><br>
+            <label for="nationality">Nationality:</label>
+            <select name="nationality" id="nationality"> required
+                <option value="">Select your Nationality</option>
+                <option value="america">America</option>
+                <option value="berlin">Berlin</option>
+                <option value="canada">Canada</option>
+                <option value="uganda">Unganda</option>
+            </select>
+            <br><br>
+            <fieldset>
+                <legend style="color: blue;">Event Preferences</legend>
+                <label for="sessions">Select event sessions:</label>
+                <select name="sessions" id="sessions">
+                    <option value="workshop">Workshop</option>
+                    <option value="networking">Networking</option>
+                    <option value="engineering">Engineering</option>
+                    <option value="catering">Catering</option>
+                    <option value="welding">Welding</option>
+                    <option value="cosmetology">Cosmetology</option>
+                    <option value="decoration">Decoration</option>
+                </select>  
+                <br><br>
+                <label for="dietary">Dietary Restrictions:</label>
+                <textarea name="dietary" id="dietary"></textarea>
+                <label>
+                    <input type="checkbox" name="newsletter" value="yes">Subscribe to newsletter
+                </label>
+                <br><br>
+                <label for="resume">Upload Resume ( Optional ):</label>
+                <input type="file" name="resume" id="resume">
+                <br><br>
+                <button type="submit">Register Now</button>
+            </fieldset>
+
+        </fieldset>
+        
+    </form>
+</body>
+</html>
